@@ -1,28 +1,7 @@
 ## Customers
-
-* make orders, have orders tracked for reward points
-* as a guest I'd like a record of individual ticket, or grouped by week etc.
-
-## Employees
-
-* as an employee I'd like to look at my personal daily sales
-* as an employee I 
+* I want to enter a reservation in a web form & receive confirmation from the restaurant
+* I want to earn reward points for items I order at the restaurant
 
 ## Managers
-
-* get reports (date range, or daily/monthly): daily sales, item sales, menu item details, tickets (transactions);
-associate ticket to customer (telephone number as ID)
-
-* tickets grouped by customer
-* as a manager I'd like to review employees guest check average per day
-* profitability per item 
-* total items sold
-* as a manager, I'd like to reward customers based on how much they spend
-
-
-
-revenue generated per hour
-
-As a manager, I want to be able to view  
-
-## Administrators
+* I want to view reports on customers, employees, and items ordered (e.g., customer orders within date range, item popularity, employee sales, revenue per hour)
+* I want to view/manage employee/table schedules
