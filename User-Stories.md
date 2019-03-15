@@ -10,6 +10,6 @@
     * profitability of items / date [_est. time 1hr_]
     * customer orders (avg, total) / date [_est. time 1hr_]
     * customer orders count / timing [_est. time 1hr_]
-* I want to print a list of all customers/users
+* I want to print a list of all customers/users [_est. time 0.5hr_]
 * I want to offer customers reward points based on their past orders (stretch goal) [_est. time 2hrs_]
 * I want to view/manage employee/table schedules (stretch goal) [_est. time 6hrs_]
